@@ -1,0 +1,16 @@
+[project]
+name = "zamanbank-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "agno>=2.1.8",
+    "fastapi[standard]>=0.119.0",
+    "google-genai>=1.45.0",
+    "mcp>=1.18.0",
+    "sqlalchemy>=2.0.44",
+    "aiogram>=3.9.0",
+    "pydantic-ai>=1.1.0",
+    "chromadb>=1.2.0",
+]
